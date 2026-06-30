@@ -1,0 +1,6 @@
+{
+  "name": "بوابة نتائج الامتحانات الوزارية",
+  "description": "منصة نتائج الامتحانات لوزارة التربية العراقية - استعلام عن نتائج الطلاب للعام الدراسي 2025-2026",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
